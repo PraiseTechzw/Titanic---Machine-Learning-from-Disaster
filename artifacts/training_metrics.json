@@ -1,0 +1,66 @@
+{
+  "ensemble": {
+    "accuracy": 0.8361391694725028,
+    "threshold": 0.5
+  },
+  "ensemble_weights": {
+    "logistic_regression": 0.33980892654733924,
+    "random_forest": 0.32603415314834827,
+    "xgboost": 0.3341569203043125
+  },
+  "model_cv": {
+    "logistic_regression": {
+      "fold_accuracies": [
+        0.8491620111731844,
+        0.8146067415730337,
+        0.8202247191011236,
+        0.8089887640449438,
+        0.8426966292134831
+      ],
+      "mean_accuracy": 0.8271357730211537,
+      "std_accuracy": 0.01588300124450359
+    },
+    "random_forest": {
+      "fold_accuracies": [
+        0.8603351955307262,
+        0.8539325842696629,
+        0.8089887640449438,
+        0.8314606741573034,
+        0.8426966292134831
+      ],
+      "mean_accuracy": 0.8394827694432239,
+      "std_accuracy": 0.018155925175450238
+    },
+    "xgboost": {
+      "fold_accuracies": [
+        0.8603351955307262,
+        0.848314606741573,
+        0.8089887640449438,
+        0.8370786516853933,
+        0.848314606741573
+      ],
+      "mean_accuracy": 0.8406063649488418,
+      "std_accuracy": 0.01743661771666969
+    }
+  },
+  "seed": 42,
+  "test_rows": 418,
+  "top_features": [
+    "Title_Mr",
+    "SexBinary",
+    "Pclass",
+    "Title_Miss",
+    "FamilySizeCategory_Large",
+    "FareLog",
+    "AgeClass",
+    "NameLength",
+    "Title_Mrs",
+    "Age",
+    "FarePerPerson",
+    "Fare",
+    "Title_Master",
+    "FamilySize",
+    "Deck_Unknown"
+  ],
+  "train_rows": 891
+}

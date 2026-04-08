@@ -1,0 +1,4 @@
+Top features: Title_Mr, SexBinary, Pclass, Title_Miss, FamilySizeCategory_Large, FareLog, AgeClass, NameLength, Title_Mrs, Age
+Sex, title, and age-derived features usually dominate because the disaster response favored women and children.
+Fare, deck, and passenger class act as strong socioeconomic proxies, which often capture cabin access and evacuation priority.
+Family and ticket-group features add signal by separating solo travelers from tightly linked family or booking groups.
